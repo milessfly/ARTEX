@@ -1,0 +1,127 @@
+1:"$Sreact.fragment"
+a:"/_next/static/chunks/3101otqkcdpqj.js"
+b:"/_next/static/chunks/2v5sue3gn1neh.js"
+c:"/_next/static/chunks/3x-vpt50rh3he.js"
+d:"/_next/static/chunks/130hdyjib8f-n.js"
+e:"/_next/static/chunks/2yoqb-3_7xasl.js"
+f:"/_next/static/chunks/058w9r09oqxm2.js"
+10:I[168027,["$a","$b","$c","$d","$e","$f"],"default",1]
+:HL["/_next/static/chunks/21_ph5otuqxv2.css","style"]
+:HL["/_next/static/chunks/345mdgyme2zpg.css","style"]
+:HL["/_next/static/media/GeistMono_Variable-s.p.3ms9vq719j3f8.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/GeistPixel_Circle.p.0rqe0db4f0cia.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/GeistPixel_Grid.p.2ss63b6eqyzy4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/GeistPixel_Line.p.1gvmpev-r-ty_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/GeistPixel_Square.p.2hsizu-z_gncm.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/GeistPixel_Triangle.p.04xw1z5oncddb.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/Geist_Variable-s.p.0mrjj4bg00-he.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:Td56,
+    (function () {
+      try {
+        var root = document.documentElement;
+        var PERSISTENCE = {"theme_mode":"client-cookie","theme_preset":"client-cookie","font":"client-cookie","content_layout":"client-cookie","navbar_style":"client-cookie","sidebar_variant":"client-cookie","sidebar_collapsible":"client-cookie"};
+        var DEFAULTS = {"theme_mode":"light","theme_preset":"default","font":"geist","content_layout":"full-width","navbar_style":"sticky","sidebar_variant":"floating","sidebar_collapsible":"icon"};
+
+        function readCookie(name) {
+          var match = document.cookie.split("; ").find(function(c) {
+            return c.startsWith(name + "=");
+          });
+          return match ? decodeURIComponent(match.split("=")[1]) : null;
+        }
+
+        function readLocal(name) {
+          try {
+            return window.localStorage.getItem(name);
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function readPreference(key, fallback) {
+          var mode = PERSISTENCE[key];
+          var value = null;
+
+          if (mode === "localStorage") {
+            value = readLocal(key);
+          }
+
+          if (!value && (mode === "client-cookie" || mode === "server-cookie")) {
+            value = readCookie(key);
+          }
+
+          if (!value || typeof value !== "string") {
+            return fallback;
+          }
+
+          return value;
+        }
+
+        var rawMode = readPreference("theme_mode", DEFAULTS.theme_mode);
+        var rawPreset = readPreference("theme_preset", DEFAULTS.theme_preset);
+        var rawFont = readPreference("font", DEFAULTS.font);
+        var rawContentLayout = readPreference("content_layout", DEFAULTS.content_layout);
+        var rawNavbarStyle = readPreference("navbar_style", DEFAULTS.navbar_style);
+        var rawSidebarVariant = readPreference("sidebar_variant", DEFAULTS.sidebar_variant);
+        var rawSidebarCollapsible = readPreference("sidebar_collapsible", DEFAULTS.sidebar_collapsible);
+
+        var isValidMode = rawMode === "dark" || rawMode === "light" || rawMode === "system";
+        var mode = isValidMode ? rawMode : DEFAULTS.theme_mode;
+        var resolvedMode =
+          mode === "system" && window.matchMedia
+            ? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+            : mode;
+        var preset = rawPreset || DEFAULTS.theme_preset;
+        var font = rawFont || DEFAULTS.font;
+        var contentLayout = rawContentLayout || DEFAULTS.content_layout;
+        var navbarStyle = rawNavbarStyle || DEFAULTS.navbar_style;
+        var sidebarVariant = rawSidebarVariant || DEFAULTS.sidebar_variant;
+        var sidebarCollapsible = rawSidebarCollapsible || DEFAULTS.sidebar_collapsible;
+
+        root.classList.toggle("dark", resolvedMode === "dark");
+        root.setAttribute("data-theme-mode", mode);
+        root.setAttribute("data-theme-preset", preset);
+        root.setAttribute("data-font", font);
+        root.setAttribute("data-content-layout", contentLayout);
+        root.setAttribute("data-navbar-style", navbarStyle);
+        root.setAttribute("data-sidebar-variant", sidebarVariant);
+        root.setAttribute("data-sidebar-collapsible", sidebarCollapsible);
+
+        root.style.colorScheme = resolvedMode === "dark" ? "dark" : "light";
+
+      } catch (e) {
+        console.warn("ThemeBootScript error:", e);
+      }
+    })();
+  6:X
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$L8","p":false,"v":null}}]]
+4:[["children",{"s":"(external)","h":512,"d":{"r":"$L5","p":false,"v":"$6"},"c":"$Q7"}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/21_ph5otuqxv2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/345mdgyme2zpg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3101otqkcdpqj.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2v5sue3gn1neh.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/_next/static/chunks/3x-vpt50rh3he.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/_next/static/chunks/130hdyjib8f-n.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/_next/static/chunks/2yoqb-3_7xasl.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/_next/static/chunks/058w9r09oqxm2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","dir":"ltr","className":"_0gWAG_variable XNiORW_variable _8xuA9W_variable cbBv-G_variable EHqQ3q_variable FoxUCa_variable _6prvLa_variable wUnx9G_variable wuNFUq_variable _2mTo9a_variable jPT9qa_variable Yt-Tla_variable uoq-Yq_variable _5QnTWW_variable jQZ8DW_variable IWx-KG_variable _7oZ69W_variable _5ZZ6Fq_variable","data-theme-mode":"light","data-theme-preset":"default","data-content-layout":"full-width","data-navbar-style":"sticky","data-sidebar-variant":"floating","data-sidebar-collapsible":"icon","data-font":"geist","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}]}],"$L3"]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":"$L9","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11","$L12"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"pe--Pls4j-kqhDZUFhCqn"}
+13:"AppDirectionProvider"
+14:I[614933,["$a","$b","$c","$d","$e","$f"],"$13",1]
+15:I[32131,["$a","$b","$c","$d","$e","$f"],"QueryProvider"]
+16:I[746798,["$a","$b","$c","$d","$e","$f"],"TooltipProvider",1]
+17:"PreferencesStoreProvider"
+18:I[651027,["$a","$b","$c","$d","$e","$f"],"$17",1]
+19:I[339756,["$a","$b","$c","$d","$e","$f"],"default"]
+1a:I[837457,["$a","$b","$c","$d","$e","$f"],"default"]
+1b:"/_next/static/chunks/0q1z9xtyhukr6.js"
+1c:I[329306,["$a","$b","$c","$d","$e","$f","$1b"],"default",1]
+1d:I[713354,["$a","$b","$c","$d","$e","$f"],"Toaster",1]
+1f:I[897367,["$a","$b","$c","$d","$e","$f"],"OutletBoundary"]
+20:"$Sreact.suspense"
+22:"ViewportBoundary"
+23:I[897367,["$a","$b","$c","$d","$e","$f"],"$22"]
+25:"MetadataBoundary"
+26:I[897367,["$a","$b","$c","$d","$e","$f"],"$25"]
+3:["$","body",null,{"className":"min-h-screen antialiased","children":["$","$L14",null,{"children":["$","$L15",null,{"children":["$","$L16",null,{"children":["$","$L18",null,{"themeMode":"light","themePreset":"default","contentLayout":"full-width","navbarStyle":"sticky","font":"geist","children":[["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1a",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L1c",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L1d",null,{}]]}]}]}]}]}]
+5:["$","$1","c",{"children":[null,["$","$L19",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L1a",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L1c",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]
+8:["$","$1","c",{"children":["$L1e",null,["$","$L1f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}]
+9:["$","$1","h",{"children":[null,["$","$L23",null,{"children":"$L24"}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":"$L27"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/21_ph5otuqxv2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+12:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/345mdgyme2zpg.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+1e:E{"digest":"NEXT_REDIRECT;replace;/function/tasks;307;"}
+6:C
+24:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+28:I[27201,["$a","$b","$c","$d","$e","$f"],"IconMark"]
+21:null
+27:[["$","title","0",{"children":"ARTEX — Autonomous Penetration Testing Console"}],["$","meta","1",{"name":"description","content":"Console for the LLM-driven autonomous penetration testing system"}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.1uboyqwm7-s27.ico","sizes":"48x48","type":"image/x-icon"}],["$","link","3",{"rel":"icon","href":"/icon.png?icon.1t5mmog10jf3s.png","sizes":"192x192","type":"image/png"}],["$","$L28","4",{}]]
