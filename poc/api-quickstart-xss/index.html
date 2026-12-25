@@ -84,6 +84,13 @@
  * Replicated here with URLSearchParams (decodes) + document.write (raw).
  */
 (function () {
+  /* Alert-call recorder: automation hosts auto-dismiss dialogs, so every
+   * alert() invocation is recorded (message preserved) before it fires.
+   * Human visitors still see the real dialog. window.__alerts = proof-of-call. */
+  window.__alerts = [];
+  var _origAlert = window.alert;
+  window.alert = function (m) { window.__alerts.push(String(m)); _origAlert.call(window, m); };
+
   var qs = new URLSearchParams(location.search);
   var code = qs.get('code');
   var state = qs.get('state');
