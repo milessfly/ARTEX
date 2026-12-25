@@ -7,7 +7,7 @@ TOKEN=$(docker compose logs artex 2>/dev/null | grep -oE '/setup page: ?[A-Za-z0
 if [ -z "$TOKEN" ]; then
   TOKEN=$(docker logs artex-artex-1 2>&1 | grep -oE '/setup page: ?[A-Za-z0-9]+' | head -1 | sed -E 's/.*page: ?//' | tr -d '[:space:]')
 fi
-if [ -z "$TOKEN" ]; then echo NO-TOKEN; docker logs artex-artex-1 2>&1 | grep -i "setup" | head -3; exit 1; fi
+if [ -z "$TOKEN" ]; then echo NO-TOKEN; read -rs _; exit 1; fi
 echo "setup token captured (len ${#TOKEN})"
 read -rs PASS
 RESP=$(curl -s -X POST http://localhost:8787/api/auth/init -H 'content-type: application/json' -d "{\"setup_token\":\"$TOKEN\",\"password\":\"$PASS\"}")
